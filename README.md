@@ -5,13 +5,13 @@
 A weekly digest of news on **AI agents, automation, models, safety, infrastructure and retrieval**, built automatically from 10 public RSS/Atom feeds by a GitHub Action every Monday.
 
 <!-- latest:start -->
-**Latest: [23 Nov 2026](digests/2026-11-23.md)**
+**Latest: [30 Nov 2026](digests/2026-11-30.md)**
 
-- [How to build and maintain an agentic evaluation](https://huggingface.co/blog/agentic-evals) · Hugging Face
-- [Here are the top AI agents that can live in your text messages](https://techcrunch.com/2026/11/21/all-the-ai-agents-that-can-live-in-your-text-messages/) · TechCrunch AI
-- [New in AWS Quick: More capable flows, an updated web experience, and agents that work together](https://aws.amazon.com/blogs/machine-learning/new-in-aws-quick-more-capable-flows-an-updated-web-experience-and-agents-that-work-together/) · AWS Machine Learning
-- [Introducing Tool Retrieval in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/) · Google AI
-- [Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents](https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/) · NVIDIA
+- [Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google](https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/) · TechCrunch AI
+- [datasette-mcp 0.4](https://simonwillison.net/2026/Nov/27/datasette-mcp/) · Simon Willison
+- [Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems](https://huggingface.co/blog/training-swarms) · Hugging Face
+- [How iFood scales coding agents across 15,000 repositories](https://openai.com/business/customer-stories/ifood) · OpenAI
+- [We're rolling out a new model training control for Search Services History.](https://blog.google/products-and-platforms/products/search/search-services-history-controls/) · Google AI
 <!-- latest:end -->
 
 All past issues are in [`digests/`](digests/).
