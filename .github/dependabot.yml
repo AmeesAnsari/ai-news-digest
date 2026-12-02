@@ -1,0 +1,10 @@
+# Monthly, grouped dependency updates so they arrive as one reviewable PR.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: "/"
+    schedule:
+      interval: monthly
+    groups:
+      actions:
+        patterns: ["*"]
